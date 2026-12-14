@@ -1,6 +1,6 @@
 cask "fuzzy-clock" do
-  version "0.4.1"
-  sha256 "352b1c82653d7e95447acb66dd69465b4e8e3db6e3b44381c9a286873f13ca95"
+  version "0.4.3"
+  sha256 "a59271e037e966aec1ae673041bd13373cd93a791542396153385bbabd8dd876"
 
   url "https://github.com/Lollipop-Apps/fuzzy-clock/releases/download/v#{version}/FuzzyClock-#{version}-macOS-arm64-notarized.zip"
   name "Fuzzy Clock"
